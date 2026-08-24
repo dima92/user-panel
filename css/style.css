@@ -1,0 +1,133 @@
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/InterRegular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/InterMedium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/InterSemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/InterBold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.user-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 20px;
+  width: 100%;
+  max-width: 1120px;
+  min-height: 144px;
+  border: 1px solid #2a2a2a;
+  border-radius: 32px;
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.user-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.user-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.user-role {
+  font-size: 14px;
+  color: #a1a1aa;
+  font-weight: 400;
+}
+
+.user-meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.user-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  box-shadow: 0 2px 4px 0 rgba(249, 115, 22, 0.25);
+  width: 10px;
+  height: 10px;
+  background-color: #a2f916;
+  border-radius: 50%;
+}
+
+.status-text {
+  font-weight: 600;
+  font-size: 14px;
+  color: #a2f916;
+}
+
+.btn-profile {
+  padding: 16px;
+  background-color: #27272a;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid #404040;
+  border-radius: 16px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+
+.btn-profile:hover {
+  background-color: #404040;
+  border-color: #525252;
+}
+
+.btn-profile:active {
+  background-color: #171717;
+}
